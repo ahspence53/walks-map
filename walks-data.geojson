@@ -2006,11 +2006,11 @@
     {
       "type": "Feature",
       "geometry": {
+        "type": "Point",
         "coordinates": [
-          -4.260635,
-          55.721696
-        ],
-        "type": "Point"
+          -4.178066,
+          55.696406
+        ]
       },
       "properties": {
         "name": "Walk 77. Whitelee from Ardochrig Road.",
