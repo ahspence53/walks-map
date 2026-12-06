@@ -1,7 +1,9 @@
 const map = L.map('map').setView([55.589242, -4.586690], 10);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 19,
-  attribution: '&copy; OpenStreetMap contributors'
+
+L.tileLayer('https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png', {
+  maxZoom: 20,
+  subdomains: 'abc',
+  attribution: '&copy; OpenStreetMap contributors | Map style: <a href="https://www.cyclosm.org/">CyclOSM</a>'
 }).addTo(map);
 
 // One cluster group allows walks from different years to cluster together.
