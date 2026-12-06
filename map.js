@@ -1,9 +1,8 @@
-L.tileLayer('https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png', {
-  maxZoom: 20,
-  attribution: '&copy; <a href="https://www.cyclosm.org">CyclOSM</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+const map = L.map('map').setView([55.589242, -4.586690], 10);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
-
-openTopoMap.addTo(map);
 
 // One cluster group allows walks from different years to cluster together.
 // Year filters add/remove their own markers from this shared group.
@@ -235,7 +234,7 @@ fetch('walks-data.geojson')
     });
 
     walkCluster.addLayers(allMarkers);
-    statusEl.textContent = `${total} walk markers loaded across ${years.length} yearly layers. Zoom into 'clustered' layers to see walk pins. Select a marker to try its GPX track.`;
+    statusEl.textContent = `${total} walk markers loaded across ${years.length} yearly layers. Select a marker to try its GPX track.`;
   })
   .catch(error => {
     console.error(error);
